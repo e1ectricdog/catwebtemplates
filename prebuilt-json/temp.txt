@@ -1,0 +1,11 @@
+  {
+    "name": "Color Picker",
+    "features": "<b>New!</b> </br> This color picker allows users to select a color from HSV (hue, saturation, value) sliders.",
+    "authors": [
+      { "discord": "electricdog", "roblox": "e1ectricdog" }
+    ],
+    "tags": ["UI", "scripted"],
+    "uploadCode": "d7WpKw",
+    "youtube": false,
+    "requiresWarning": false
+  },
